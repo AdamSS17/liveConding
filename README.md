@@ -49,3 +49,4 @@ Codes : 200, 201, 400, 401 (utilisatrice inconnue), 403, 409.
 - Pas de correction d'erreur de saisie (prévoir une écriture d'annulation, jamais une suppression).
 - Avec très peu de membres, le solde global « anonyme » permet de déduire l'épargne des autres.
 - L'anti-doublon repose sur la référence : un même versement saisi avec deux références est crédité deux fois.
+# liveConding
